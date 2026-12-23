@@ -1,0 +1,38 @@
+{
+  "dataset": "Synthetic financial-history dataset",
+  "rows": 5000,
+  "features": [
+    "annual_income",
+    "debt_to_income_ratio",
+    "payment_history_score",
+    "credit_utilization",
+    "late_payment_count",
+    "credit_age_months",
+    "savings_ratio"
+  ],
+  "test_rows": 1250,
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8488,
+      "precision": 0.84,
+      "recall": 0.8206039076376554,
+      "f1_score": 0.8301886792452831,
+      "roc_auc": 0.9165962133610492
+    },
+    "random_forest": {
+      "accuracy": 0.9424,
+      "precision": 0.9439421338155516,
+      "recall": 0.9271758436944938,
+      "f1_score": 0.9354838709677419,
+      "roc_auc": 0.9861032470571202
+    }
+  },
+  "selected_model": "random_forest",
+  "selected_metrics": {
+    "accuracy": 0.9424,
+    "precision": 0.9439421338155516,
+    "recall": 0.9271758436944938,
+    "f1_score": 0.9354838709677419,
+    "roc_auc": 0.9861032470571202
+  }
+}
